@@ -3032,6 +3032,29 @@
           "error": "SELECTOR_NO_ENCONTRADO: a#PEDI | a[href*=\"pedidos.yanbal\"] | ::-p-text(Realizar Pedido)"
         }
       }
+    },
+    {
+      "fecha": "2026-12-03T17:19:14.437Z",
+      "lighthouse": "12.8.2",
+      "recorridos": {
+        "inicio": {
+          "ok": true,
+          "score": 53,
+          "fcpMs": 6743,
+          "lcpMs": 9826,
+          "tbtMs": 282,
+          "cls": 0,
+          "speedIndexMs": 6743,
+          "ttfbMs": 44,
+          "pesoKb": 1417,
+          "jsSinUsarKb": 294,
+          "redireccionesMs": 0
+        },
+        "pedido-real": {
+          "ok": false,
+          "error": "SELECTOR_NO_ENCONTRADO: a#PEDI | a[href*=\"pedidos.yanbal\"] | ::-p-text(Realizar Pedido)"
+        }
+      }
     }
   ]
 }
